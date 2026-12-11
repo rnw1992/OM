@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mijn opvolging – Outlook-add-in</title>
+  <link rel="icon" href="assets/icon-32.png">
+  <style>
+    body{font-family:"Segoe UI",-apple-system,Inter,Roboto,sans-serif;color:#242424;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6}
+    h1{display:flex;align-items:center;gap:12px;font-size:28px;margin-bottom:4px}
+    h1 img{width:44px;height:44px}
+    .lead{color:#616161;margin-top:0}
+    .btn{display:inline-block;background:#0f6cbd;color:#fff;text-decoration:none;font-weight:600;padding:9px 18px;border-radius:4px}
+    .btn.sec{background:#fff;color:#242424;border:1px solid #d1d1d1;margin-left:6px}
+    ol li{margin-bottom:6px}
+    code{background:#f5f5f5;padding:1px 5px;border-radius:3px}
+    .note{background:#ebf3fc;border-left:4px solid #0f6cbd;padding:10px 14px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <h1><img src="assets/icon-128.png" alt="">Mijn opvolging</h1>
+  <p class="lead">Een Outlook-add-in voor opmerkingen, deadlines en "antwoord verwacht" bij je mails, met één overzicht.</p>
+  <p><a class="btn" href="manifest.xml" download="manifest.xml">manifest.xml downloaden</a></p>
+
+  <h2>Installeren in de nieuwe Outlook</h2>
+  <ol>
+    <li>Download <b>manifest.xml</b> met de knop hierboven.</li>
+    <li>Open in je browser <a href="https://aka.ms/olksideload">aka.ms/olksideload</a>. In de nieuwe Outlook opent dan het venster <b>Add-ins voor Outlook</b>.</li>
+    <li>Kies <b>Mijn add-ins</b> en scrol naar <b>Aangepaste add-ins</b>.</li>
+    <li>Klik op <b>Een aangepaste add-in toevoegen → Toevoegen vanuit bestand</b> en kies <code>manifest.xml</code>.</li>
+    <li>Bevestig de waarschuwing met <b>Installeren</b>.</li>
+  </ol>
+  <h2>Bijwerken</h2>
+  <ol>
+    <li>Open in Outlook het overzicht, klik op het schild en kies <b>Back-up downloaden</b>.</li>
+    <li>Ga naar <a href="https://aka.ms/olksideload">aka.ms/olksideload</a> → <b>Mijn add-ins</b> → <b>Mijn opvolging</b> → <b>…</b> → <b>Verwijderen</b>.</li>
+    <li>Download de nieuwe <b>manifest.xml</b> en installeer hem zoals hierboven. Herstart Outlook.</li>
+  </ol>
+  <p class="note">Je opmerkingen en deadlines blijven op je eigen pc en in je eigen mailbox. Deze website bevat alleen de programmacode.</p>
+</body>
+</html>
